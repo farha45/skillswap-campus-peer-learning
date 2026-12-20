@@ -5,3 +5,7 @@ Description: REPLACE THIS WITH THE EXACT TRELLO DESCRIPTION
 Description: Students can create and manage requests for one-to-one academic tutoring.
 **Status: Implemented**
 
+## FR-11: Transaction and Point History
+Description: Students can view their point transactions and tutoring history.
+**Status: Implemented**
+
