@@ -13,3 +13,7 @@ Description: Students can view their point transactions and tutoring history.
 Description: Students earn points by helping peers and can view and manage their point balance in a wallet.
 **Status: Implemented**
 
+## FR-13: Academic Verification
+Description: Students verify their university identity using university credentials before accessing student features.
+**Status: Implemented**
+
