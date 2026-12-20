@@ -9,3 +9,7 @@ Description: Students can create and manage requests for one-to-one academic tut
 Description: Students can view their point transactions and tutoring history.
 **Status: Implemented**
 
+## FR-04: Point Earning & Wallet
+Description: Students earn points by helping peers and can view and manage their point balance in a wallet.
+**Status: Implemented**
+
