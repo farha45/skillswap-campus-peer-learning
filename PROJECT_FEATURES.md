@@ -17,3 +17,4 @@ Description: Students earn points by helping peers and can view and manage their
 Description: Students verify their university identity using university credentials before accessing student features.
 **Status: Implemented**
 
+## FR-03: Academic Help Requests
