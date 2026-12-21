@@ -18,3 +18,7 @@ Description: Students verify their university identity using university credenti
 **Status: Implemented**
 
 ## FR-03: Academic Help Requests
+## FR-09: Profile Management
+This task involves implementing profile management functionality, allowing users to view, edit, and update their personal information and profile details.
+**Status: Implemented**
+
