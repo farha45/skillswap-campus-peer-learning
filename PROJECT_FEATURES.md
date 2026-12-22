@@ -33,3 +33,17 @@ This feature allows students to view their previous tutoring sessions, including
 
 **Status: Implemented**
 
+
+
+
+
+# FR-25: Student Credential Verification
+
+# 
+
+This feature allows students to verify their student credentials to confirm their identity and eligibility as students within the SkillSwap platform.
+
+
+
+**Status: Implemented**
+
